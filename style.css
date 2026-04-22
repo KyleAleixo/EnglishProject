@@ -1,0 +1,357 @@
+/* ==============================
+   Mr. Morale Blog — Color palette
+   Pulled from the album cover:
+   - cream walls (background)
+   - warm off-white (light surface)
+   - deep oxblood / brown (headings, accents)
+   - muted gold (highlights, crown)
+   - near-black (body text)
+   ============================== */
+
+:root {
+  --bg: #ebe4d6;            /* cream wall */
+  --bg-soft: #f3ede0;       /* lighter cream */
+  --ink: #1a1613;           /* near-black */
+  --ink-soft: #3a332c;      /* softened brown-black body text */
+  --accent: #7a2019;        /* deep oxblood */
+  --accent-dark: #531613;   /* darker oxblood */
+  --gold: #b78c3e;          /* crown gold */
+  --rule: #c8bfac;          /* divider line */
+  --muted: #6b5f4e;         /* metadata */
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--ink-soft);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 18px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--accent-dark);
+}
+
+em {
+  font-style: italic;
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 400;
+}
+
+strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* ===== LAYOUT WRAPPERS ===== */
+.wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.wrap-narrow {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ===== SITE HEADER ===== */
+.site-header {
+  border-bottom: 1px solid var(--rule);
+  background: var(--bg);
+  padding: 22px 0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: blur(8px);
+  background: rgba(235, 228, 214, 0.92);
+}
+
+.site-header .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 600;
+  font-size: 22px;
+  color: var(--accent);
+  letter-spacing: -0.01em;
+}
+
+.site-header nav {
+  display: flex;
+  gap: 28px;
+}
+
+.site-header nav a {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink-soft);
+  letter-spacing: 0.02em;
+}
+
+.site-header nav a:hover {
+  color: var(--accent);
+}
+
+/* ===== HERO ===== */
+.hero {
+  padding: 60px 0 40px;
+  background: var(--bg-soft);
+  border-bottom: 1px solid var(--rule);
+}
+
+.hero-image {
+  max-width: 420px;
+  margin: 0 auto 48px;
+  box-shadow: 0 30px 60px rgba(26, 22, 19, 0.25);
+}
+
+.hero-image img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.hero-text {
+  text-align: center;
+}
+
+.eyebrow {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--gold);
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 64px;
+  font-weight: 600;
+  line-height: 1.05;
+  color: var(--ink);
+  margin: 0 0 20px;
+  letter-spacing: -0.02em;
+  font-variation-settings: "opsz" 144;
+}
+
+.subtitle {
+  font-size: 22px;
+  line-height: 1.45;
+  color: var(--ink-soft);
+  margin: 0 0 36px;
+  font-weight: 400;
+}
+
+.meta {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  font-size: 14px;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.meta .dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--muted);
+}
+
+/* ===== CONTENT ===== */
+.content {
+  padding: 56px 24px;
+}
+
+.content p {
+  margin: 0 0 24px;
+  font-size: 18px;
+  line-height: 1.75;
+}
+
+.lede {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 24px !important;
+  line-height: 1.55 !important;
+  color: var(--ink);
+  font-weight: 400;
+  margin-bottom: 32px !important;
+}
+
+.chapter-label {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--gold);
+  margin-bottom: 14px;
+}
+
+.content h2 {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 42px;
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--ink);
+  margin: 0 0 32px;
+  letter-spacing: -0.015em;
+}
+
+/* ===== IMAGES ===== */
+.img-block {
+  margin: 40px 0;
+  padding: 0;
+}
+
+.img-block img {
+  width: 100%;
+  border-radius: 2px;
+  box-shadow: 0 20px 40px rgba(26, 22, 19, 0.2);
+}
+
+.img-block figcaption {
+  margin-top: 14px;
+  font-size: 14px;
+  color: var(--muted);
+  text-align: center;
+  font-style: italic;
+  font-family: 'Fraunces', Georgia, serif;
+}
+
+/* ===== PULL QUOTES ===== */
+.pull-quote {
+  margin: 48px 0;
+  padding: 0 0 0 32px;
+  border-left: 3px solid var(--accent);
+}
+
+.pull-quote p {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 28px !important;
+  line-height: 1.35 !important;
+  color: var(--ink);
+  font-style: italic;
+  margin: 0 !important;
+  font-weight: 400;
+}
+
+.pull-quote.big p {
+  font-size: 38px !important;
+  font-weight: 500;
+  color: var(--accent-dark);
+}
+
+.pull-quote cite {
+  display: block;
+  margin-top: 16px;
+  font-size: 14px;
+  color: var(--muted);
+  font-style: normal;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+}
+
+/* ===== DIVIDER ===== */
+.divider {
+  border: none;
+  height: 1px;
+  background: var(--rule);
+  max-width: 120px;
+  margin: 20px auto;
+}
+
+/* ===== CLOSING ===== */
+.closing {
+  padding-bottom: 80px;
+}
+
+.final-line {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 28px !important;
+  line-height: 1.4 !important;
+  color: var(--accent-dark);
+  font-weight: 500;
+  margin-top: 40px !important;
+  padding-top: 32px;
+  border-top: 1px solid var(--rule);
+  font-style: italic;
+}
+
+/* ===== FOOTER ===== */
+.site-footer {
+  background: var(--ink);
+  color: var(--bg-soft);
+  padding: 48px 0 36px;
+  margin-top: 40px;
+}
+
+.site-footer p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.site-footer .small {
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--muted);
+  font-style: italic;
+  font-family: 'Fraunces', Georgia, serif;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 720px) {
+  body { font-size: 17px; }
+
+  .hero { padding: 40px 0 30px; }
+  .hero-image { max-width: 85%; margin-bottom: 32px; }
+  .hero h1 { font-size: 42px; }
+  .subtitle { font-size: 18px; }
+
+  .meta { flex-wrap: wrap; gap: 10px; }
+
+  .content { padding: 40px 20px; }
+  .content h2 { font-size: 30px; }
+  .lede { font-size: 20px !important; }
+
+  .pull-quote { padding-left: 20px; margin: 32px 0; }
+  .pull-quote p { font-size: 22px !important; }
+  .pull-quote.big p { font-size: 28px !important; }
+
+  .final-line { font-size: 22px !important; }
+
+  .site-header nav { gap: 16px; }
+  .site-header nav a { font-size: 13px; }
+}
+
+@media (max-width: 480px) {
+  .site-header nav a:not(:last-child) { display: none; }
+  .hero h1 { font-size: 34px; }
+}
